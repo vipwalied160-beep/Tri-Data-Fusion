@@ -26,14 +26,6 @@
 *   **Visualization:** Recharts.
 *   **AI/Math:** Advanced statistical algorithms & Local ML Engine.
 
----
-
-## 🚀 البدء السريع (Quick Start)
-
-```sh
-# تثبيت المكتبات
-npm install && npm run dev
-```
 
 ## Technologies Used
 
@@ -45,10 +37,6 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 - Supabase
-
-## Deployment
-
-You can deploy this project to any static hosting service like Vercel, Netlify, or GitHub Pages.
 
 ## Features
 
