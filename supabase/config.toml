@@ -1,0 +1,25 @@
+project_id = "ipqqoveajllgfjtoliow"
+
+[functions.search-datasets]
+verify_jwt = false
+
+[functions.process-validation]
+verify_jwt = false
+
+[functions.process-cleaning]
+verify_jwt = false
+
+[functions.process-filtering]
+verify_jwt = false
+
+[functions.process-schema]
+verify_jwt = false
+
+[functions.run-ml-model]
+verify_jwt = false
+
+[functions.ai-process-data]
+verify_jwt = false
+
+[functions.ai-analyze-data]
+verify_jwt = false
