@@ -1,27 +1,38 @@
-# TriDataFusion - AI-Powered Data Platform
+# 🚀 Tri Data Fusion| الانصهار الثلاثي للبيانات
+**Tri Data Forge** هي منصة متكاملة مصممة لتبسيط دورة حياة البيانات بالكامل. تهدف المنصة إلى تحويل البيانات الخام إلى رؤى تنبؤية وقرارات ذكية من خلال دمج ثلاثة مسارات أساسية:
 
-Unify Data Engineering, Analytics, and AI in one intelligent platform. Transform raw data into predictive intelligence with TriDataFusion.
+---
 
-## Getting Started
+ 🛠️ الركائز الأساسية
 
-### Prerequisites
+### 1. 🏗️ هندسة البيانات (Data Engineering)
+*   **التنظيف الذكي:** معالجة تلقائية للقيم المفقودة والشاذة (Outliers).
+*   **هيكلة البيانات:** تحويل الجداول إلى مخططات احترافية (Star Schema) وتوليد كود SQL جاهز.
 
-- Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 2. 📊 التحليلات المتقدمة (AI Analytics)
+*   **لوحات تفاعلية:** رسوم بيانية ديناميكية توضح الأنماط والاتجاهات فورياً.
+*   **التحليل الإحصائي:** حساب المتوسطات، الانحراف المعياري، والجداول المحورية (Pivot Tables).
 
-### Installation
+### 3. 🧠 علوم البيانات (Data Science)
+*   **AutoML:** بناء وتدريب نماذج التعلم الآلي (تنبؤ وتصنيف) تلقائياً.
+*   **دعم القرار:** محرك ذكاء اصطناعي يقدم توصيات استراتيجية بناءً على نتائج النماذج.
+
+---
+
+## 💻 التقنيات المستخدمة
+
+*   **Frontend:** React.js, TypeScript, Tailwind CSS, Shadcn UI.
+*   **Backend:** Supabase (Auth, Storage, Database).
+*   **Visualization:** Recharts.
+*   **AI/Math:** Advanced statistical algorithms & Local ML Engine.
+
+---
+
+## 🚀 البدء السريع (Quick Start)
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm install
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+# تثبيت المكتبات
+npm install && npm run dev
 ```
 
 ## Technologies Used
